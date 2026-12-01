@@ -237,6 +237,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "C17470"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7419e3e4-8871-4516-92a0-8ba6a82d5135")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/5a3b6747-8a7d-452e-9b99-ba3008fff6f7")
 		(sheetname "/")
@@ -432,6 +445,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" "CL21B104KCFNNNE"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "703003c3-a683-4498-bc0d-6a84af83cf84")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -716,7 +742,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "Alps Alpine SSSS810701"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -728,14 +754,15 @@
 				)
 			)
 		)
-		(property "LCSC Part" "C97433"
+		(property "JLCPCB Part#" "C97433"
 			(at 0 0 270)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "b79f601a-c8c0-4a0e-a758-76b3f0f55803")
+			(uuid "93b98150-401d-4ea8-b8c4-0925dd01b0da")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -951,6 +978,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "CL21B104KCFNNNE"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4aeb1ce-0aac-4478-9f06-6a2466c0720f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/25fd29a1-4bbc-43f5-802c-787173e0abb2")
 		(sheetname "/")
@@ -1150,6 +1190,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "C1954175"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74eed96f-98cb-48d3-b277-1ed4c9b609b0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CP_*")
 		(path "/9a6e5fde-8f09-4c5c-907c-894fe56e06e3")
 		(sheetname "/")
@@ -1345,6 +1398,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d0846f0-4169-41e5-a508-b0c40bbdde06")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1556,6 +1622,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6abdddf7-a683-4af0-a8cd-569296ee5eea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/38b560de-0654-49f7-90d3-0054037c05d2")
 		(sheetname "/")
 		(sheetfile "hyasynth.kicad_sch")
@@ -1718,7 +1797,7 @@
 		(descr "CK components KSC7 tactile switch https://www.ckswitches.com/media/1973/ksc7.pdf")
 		(tags "tactile switch ksc7")
 		(property "Reference" "SW2"
-			(at 0 3.7 270)
+			(at 0 3.7 90)
 			(layer "F.SilkS")
 			(uuid "dc16e4bc-55f0-44a3-9f47-afb62b5c482b")
 			(effects
@@ -1729,7 +1808,7 @@
 			)
 		)
 		(property "Value" "Tactile Switch"
-			(at 0 -6 270)
+			(at 0 -6 90)
 			(layer "F.Fab")
 			(uuid "e4c45af1-470c-41ff-9cef-c9e055770486")
 			(effects
@@ -1740,7 +1819,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3d872e16-ac20-4e69-a34a-b602132a7364")
@@ -1751,14 +1830,27 @@
 				)
 			)
 		)
-		(property "Description" ""
-			(at 0 0 270)
+		(property "Description" "TSG002A05026A05 or any 5mm tall 6.2mmx6.2mm switch should do"
+			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "e67ebecd-f878-41e0-964b-878e84eccb74")
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "27e06312-504b-451e-bf7f-c159ac2ca83d")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1859,7 +1951,7 @@
 			(uuid "ec501518-1fad-48e5-8fb2-0adfaac6b4ee")
 		)
 		(fp_text user "${REFERENCE}"
-			(at 0 0 270)
+			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "5c3712cb-23a4-4197-b905-e2bad375878d")
 			(effects
@@ -1966,6 +2058,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6db2a15f-7fe6-4abf-b585-172f5192f482")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2173,6 +2278,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6cbd7e43-d24e-419e-8d35-c34a01f8b3ed")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2446,6 +2564,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c56d270-a85a-4299-9b6c-ac8de9651e4e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3286,6 +3417,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0d91c24b-a517-482b-bab6-4d93c1aee8ea")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/89de4e92-75d3-4b80-b47c-41c537ff5351")
 		(sheetname "/")
 		(sheetfile "hyasynth.kicad_sch")
@@ -3489,6 +3633,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c295fc38-26eb-4069-95db-e29b755b7488")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -3700,6 +3857,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "C1952947"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3902c903-5606-4052-9fe2-47875cd7bfe1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CP_*")
 		(path "/3212fb31-6c72-4476-a39a-a9c0b82ecb0b")
 		(sheetname "/")
@@ -3899,6 +4069,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "C1954175"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ad272ec7-26bd-4d7e-b898-f7ceaa747d37")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CP_*")
 		(path "/05975061-7d00-4f6e-a794-7bed6dd2f2da")
 		(sheetname "/")
@@ -4094,6 +4277,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "962abbdf-36e6-4e2b-9758-fa6bd2b79149")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4305,6 +4501,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cc36cb5b-e45c-4425-9be4-d5b979b5cb8b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/091e3f71-7655-46ee-8e77-4e5958c6b807")
 		(sheetname "/")
 		(sheetfile "hyasynth.kicad_sch")
@@ -4508,6 +4717,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "964206ab-5d87-401e-b4eb-bdf12244ceaa")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4719,6 +4941,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bfd40bdc-29ea-4056-97d4-29ce1076bc27")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/8e36a2bb-6b6b-458b-8dd0-1aa1904df7a1")
 		(sheetname "/")
 		(sheetfile "hyasynth.kicad_sch")
@@ -4926,6 +5161,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a49506d1-a0e3-4cd2-ad5c-b9747e757ca7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/725edbc8-6947-463f-8944-212dd34c1be3")
 		(sheetname "/")
 		(sheetfile "hyasynth.kicad_sch")
@@ -5098,7 +5346,7 @@
 				)
 			)
 		)
-		(property "Value" "PAM8302AAD"
+		(property "Value" "PAM8302AASCR"
 			(at 1.65 -3.75 0)
 			(layer "F.Fab")
 			(uuid "038eab5b-19e6-497f-82c0-615562031707")
@@ -5129,6 +5377,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" "C113367"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9eebf65-caf0-447e-bada-9a82f52a47ef")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -5424,6 +5685,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "44bda24f-c6da-4958-940e-1177add239f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Connector*:*_1x??_*")
 		(path "/f96df586-90b1-4dc4-869b-df72f115a13d")
 		(sheetname "/")
@@ -5699,6 +5973,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "C17830"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89e28a88-17fb-4308-9481-6238e7a970b3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/7518bbf6-a278-456d-989e-f8d441f9c1e6")
 		(sheetname "/")
@@ -5894,6 +6181,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6649037e-ea48-48f1-8708-9f63bc568c15")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6151,6 +6451,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "C17470"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cf407637-f401-485b-b3b1-e262d416257d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/21bba121-79c4-45d0-9265-ddc2938dbd4c")
 		(sheetname "/")
@@ -6346,6 +6659,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca12d474-951f-4a15-a113-acf2f681ced6")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6557,6 +6883,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8175c609-71d2-40e3-8c14-35e9e6fb0fc1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0bbd8af0-9422-4cd9-a1cd-e31c8d1b8cf1")
 		(sheetname "/")
 		(sheetfile "hyasynth.kicad_sch")
@@ -6760,6 +7099,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "83b74191-dd0b-4a01-aded-498debad9dfd")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6971,6 +7323,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c0514cfd-e83b-4a85-8faa-1db5ccfaa1bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/7b4da999-f9e4-4c1d-bc75-0b3a3ebad32a")
 		(sheetname "/")
 		(sheetfile "hyasynth.kicad_sch")
@@ -7178,6 +7543,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "CL21B104KCFNNNE"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "de12283f-bcae-4e90-98ee-d38ae9cd740b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/b7a6bb1f-8fe6-40d7-91b8-592d0ab889d4")
 		(sheetname "/")
@@ -7373,6 +7751,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "425b3eb9-44dc-4a5c-8cd3-fd415a519610")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7650,7 +8041,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.farnell.com/datasheets/2003101.pdf"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -7662,7 +8053,7 @@
 				)
 			)
 		)
-		(property "Description" ""
+		(property "Description" "FC68133"
 			(at 0 0 180)
 			(layer "F.Fab")
 			(hide yes)
@@ -7670,6 +8061,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa198441-9316-444d-b5d0-2c307b2f0593")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7893,6 +8297,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "C1969735"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fce79008-3c4d-4fe5-995a-f995f68c8e24")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CP_*")
 		(path "/cc9c3383-c2c7-4fb3-a64a-dab85c8d1537")
 		(sheetname "/")
@@ -8088,6 +8505,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2aa1717e-33af-4b46-af2a-113fae1961c8")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8345,6 +8775,19 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" "CL21B104KCFNNNE"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7a8da90-fac5-48bc-a258-4a29c8ad63ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/f9dc5d5c-a6c1-4298-bcc9-5c0d2a14e4f6")
 		(sheetname "/")
@@ -8540,6 +8983,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part#" "C2888902"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "675be89e-7ad7-4e1f-92a1-6bec26e8560b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8853,6 +9309,20 @@
 				)
 			)
 		)
+		(property "JLCPCB Part#" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "37215a2a-b9fc-4633-ae16-81a02bec0c87")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
 		(path "/0895775b-0458-4ef8-93fb-81f2f7ead39a")
 		(sheetname "/")
 		(sheetfile "hyasynth.kicad_sch")
@@ -9057,6 +9527,20 @@
 					(size 1.27 1.27)
 					(thickness 0.15)
 				)
+			)
+		)
+		(property "JLCPCB Part#" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "c9cae90d-1ec2-4274-b638-7a8688aea497")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
 			)
 		)
 		(path "/1b998674-f60c-49d7-94e3-7408ec140148")
