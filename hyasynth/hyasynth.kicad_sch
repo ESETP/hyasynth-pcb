@@ -5522,6 +5522,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" ""
+			(at 158.75 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "6a16ef68-0358-456a-9fa7-3fd1e46f75d2")
 		)
@@ -5598,6 +5607,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
+			(at 34.29 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "815cca05-3ae2-43ea-9015-3b2ab3929998")
 		)
@@ -5666,6 +5684,15 @@
 			)
 		)
 		(property "JLCPCB Part#" "C2888902"
+			(at 91.44 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
 			(at 91.44 175.26 0)
 			(effects
 				(font
@@ -5752,6 +5779,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" ""
+			(at 31.75 53.34 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "3bef89e7-e102-4a06-8c5d-5a0a9dff5e91")
 		)
@@ -5820,6 +5856,15 @@
 			)
 		)
 		(property "JLCPCB Part#" "C2888902"
+			(at 83.82 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
 			(at 83.82 162.56 0)
 			(effects
 				(font
@@ -5904,6 +5949,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
+			(at 114.3 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "44e7b5de-41c6-4b83-9257-8c59f7120ba7")
 		)
@@ -5974,6 +6028,15 @@
 			)
 		)
 		(property "JLCPCB Part#" ""
+			(at 31.75 43.18 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" ""
 			(at 31.75 43.18 0)
 			(effects
 				(font
@@ -6115,6 +6178,15 @@
 			)
 		)
 		(property "JLCPCB Part#" "C17470"
+			(at 104.14 97.79 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" ""
 			(at 104.14 97.79 90)
 			(effects
 				(font
@@ -6331,6 +6403,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" ""
+			(at 193.04 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "28461b3a-6604-4811-8c41-8aef6d71cccf")
 		)
@@ -6511,7 +6592,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" "https://www.farnell.com/datasheets/2003101.pdf"
+		(property "Datasheet" "https://www.cliffuk.co.uk/products/jacksockets/JYO39.pdf"
 			(at 200.66 95.25 0)
 			(effects
 				(font
@@ -6529,6 +6610,15 @@
 			)
 		)
 		(property "JLCPCB Part#" ""
+			(at 200.66 95.25 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" ""
 			(at 200.66 95.25 90)
 			(effects
 				(font
@@ -6622,6 +6712,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
+			(at 257.81 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "3fe2a550-8afa-4a09-b481-3ee600fb5de2")
 		)
@@ -6689,6 +6788,15 @@
 			)
 		)
 		(property "JLCPCB Part#" "C1952947"
+			(at 151.13 93.98 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" ""
 			(at 151.13 93.98 90)
 			(effects
 				(font
@@ -6773,6 +6881,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
+			(at 243.84 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "7ca3c267-9614-44d3-9e3a-70720a3f7453")
 		)
@@ -6823,7 +6940,7 @@
 				(hide yes)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.silabs.com/documents/public/data-sheets/efm8lb1-datasheet.pdf"
 			(at 215.9 31.75 0)
 			(effects
 				(font
@@ -6840,6 +6957,15 @@
 			)
 		)
 		(property "JLCPCB Part#" ""
+			(at 215.9 31.75 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" ""
 			(at 215.9 31.75 0)
 			(effects
 				(font
@@ -7017,6 +7143,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
+			(at 59.69 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "b201b709-3866-4b44-99d8-4523997cd211")
 		)
@@ -7150,6 +7285,15 @@
 			)
 		)
 		(property "JLCPCB Part#" "C17470"
+			(at 104.14 109.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" ""
 			(at 104.14 109.22 90)
 			(effects
 				(font
@@ -7429,6 +7573,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
+			(at 121.92 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "777b3a65-acf4-4db0-8910-5c6a0c8395a6")
 		)
@@ -7497,6 +7650,15 @@
 			)
 		)
 		(property "JLCPCB Part#" ""
+			(at 92.71 36.83 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" ""
 			(at 92.71 36.83 0)
 			(effects
 				(font
@@ -7586,6 +7748,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" ""
+			(at 171.45 109.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "d6a2af5b-ac25-4053-9b20-af1052d0e99b")
 		)
@@ -7653,6 +7824,15 @@
 			)
 		)
 		(property "JLCPCB Part#" ""
+			(at 214.63 119.38 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" ""
 			(at 214.63 119.38 0)
 			(effects
 				(font
@@ -7729,6 +7909,15 @@
 			)
 		)
 		(property "JLCPCB Part#" "C2888902"
+			(at 106.68 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
 			(at 106.68 175.26 0)
 			(effects
 				(font
@@ -7814,6 +8003,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
+			(at 25.4 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "6356fe97-06cd-4a4b-b2f2-2e98498da4a1")
 		)
@@ -7890,6 +8088,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
+			(at 137.16 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "08279ebd-6740-4c35-ae71-99481fbb9cdd")
 		)
@@ -7958,6 +8165,15 @@
 			)
 		)
 		(property "JLCPCB Part#" "C2888902"
+			(at 273.05 152.4 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
 			(at 273.05 152.4 0)
 			(effects
 				(font
@@ -8107,6 +8323,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
+			(at 74.93 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "be5f784a-be17-4300-97a7-e317142c7f33")
 		)
@@ -8175,6 +8400,15 @@
 			)
 		)
 		(property "JLCPCB Part#" "C2888902"
+			(at 44.45 175.26 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
 			(at 44.45 175.26 0)
 			(effects
 				(font
@@ -8259,6 +8493,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" ""
+			(at 41.91 26.67 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "b8252c77-125a-447c-8138-d46a69a4d81d")
 		)
@@ -8332,6 +8575,15 @@
 			)
 		)
 		(property "JLCPCB Part#" "C1954175"
+			(at 181.61 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" ""
 			(at 181.61 44.45 0)
 			(effects
 				(font
@@ -8546,6 +8798,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
+			(at 99.06 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "fe48ed49-c0b3-4ad9-bc26-88a414fe8bf1")
 		)
@@ -8751,6 +9012,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" ""
+			(at 95.25 97.79 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "8ce34c1b-6b56-4c3c-a498-95b208772ef8")
 		)
@@ -8819,6 +9089,15 @@
 			)
 		)
 		(property "JLCPCB Part#" ""
+			(at 24.13 99.06 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" ""
 			(at 24.13 99.06 0)
 			(effects
 				(font
@@ -8979,6 +9258,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" ""
+			(at 151.13 88.9 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "75a7be90-106e-482c-a464-110e4aa676c5")
 		)
@@ -9122,6 +9410,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" ""
+			(at 132.08 106.68 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "25bd36d2-bb7a-4e9a-b5ee-dda5cbb99034")
 		)
@@ -9216,6 +9513,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" ""
+			(at 53.34 100.33 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "a4101076-bebe-4d1f-ae3a-006dddf9825a")
 		)
@@ -9284,6 +9590,15 @@
 			)
 		)
 		(property "JLCPCB Part#" "C2888902"
+			(at 49.53 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" "6.2mm x 6.2mm x 5mm"
 			(at 49.53 162.56 0)
 			(effects
 				(font
@@ -9497,6 +9812,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" ""
+			(at 242.57 105.41 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "023b8036-b37e-4e6b-b316-94c2bd8af4ab")
 		)
@@ -9581,6 +9905,15 @@
 				(hide yes)
 			)
 		)
+		(property "Notes" ""
+			(at 170.18 44.45 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
 		(pin "1"
 			(uuid "8f0b3b05-ca4f-4834-b4a5-f9fc3da7b935")
 		)
@@ -9648,6 +9981,15 @@
 			)
 		)
 		(property "JLCPCB Part#" "CL21B104KCFNNNE"
+			(at 95.25 109.22 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Notes" ""
 			(at 95.25 109.22 90)
 			(effects
 				(font
